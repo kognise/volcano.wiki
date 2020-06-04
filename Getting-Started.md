@@ -8,9 +8,9 @@ Here's an example of a really basic plugin:
 class TestPlugin {
 	constructor() {
 		this.id = 'test'
-    	this.name = 'Test plugin'
-    	this.description = 'Test plugin to demo Volcano.'
-    	this.defaultOn = true // Whether or not to enable the plugin on load
+		this.name = 'Test plugin'
+    		this.description = 'Test plugin to demo Volcano.'
+    		this.defaultOn = true // Whether or not to enable the plugin on load
 	}
 	
 	init(app, instance) {
