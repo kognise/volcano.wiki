@@ -81,6 +81,6 @@ module.exports = ({ SettingTab }) => {
 
 The main things to look out for here are `registerSettingTab` which is pretty self-explanatory, and the async `onEnable` function. When the plugin is enabled, it'll load the saved config asyncronously and use it to populate the stored options object which is later accessed by the settings UI.
 
-## Constomizing Widgets
+## Customizing Widgets
 
 WIP
