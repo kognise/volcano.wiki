@@ -1,1 +1,1 @@
-In lieu of an actual plugin downloading and discovery UI, you can download some unofficial plugins from [my repository](https://github.com/kognise/volcano-plugins).
+In lieu of an actual plugin downloading and discovery UI, you can download some unofficial plugins from [this repository](https://github.com/kognise/volcano-plugins).
