@@ -4,7 +4,8 @@ Disclaimer: This is entirely based on what I've seen so far looking through and 
 
 - [Getting Started](https://github.com/kognise/volcano/wiki/Getting-Started)
 - [Lifecycle Hooks](https://github.com/kognise/volcano/wiki/Lifecycle-Hooks)
-- [Registering Commands](https://github.com/kognise/volcano/wiki/Commands-&-Sidebar-Items#registering-commands)
-- [Adding Sidebar Items](https://github.com/kognise/volcano/wiki/Commands-&-Sidebar-Items#adding-sidebar-items)
-- [Settings](https://github.com/kognise/volcano/wiki/Settings) (WIP)
+- [Registering Commands](https://github.com/kognise/volcano/wiki/Commands,-Ribbons,-Status-Bars,-Oh-My!#registering-commands)
+- [Adding Sidebar Items](https://github.com/kognise/volcano/wiki/Commands,-Ribbons,-Status-Bars,-Oh-My!#adding-sidebar-items)
+- [Status Bar Items](https://github.com/kognise/volcano/wiki/Commands,-Ribbons,-Status-Bars,-Oh-My!#status-bar-items) (WIP)
+- [Settings](https://github.com/kognise/volcano/wiki/Settings)
 - [Community Plugins](https://github.com/kognise/volcano/wiki/Community-Plugins) (WIP)
