@@ -9,3 +9,8 @@ Disclaimer: This is entirely based on what I've seen so far looking through and 
 - [Status Bar Items](https://github.com/kognise/volcano/wiki/Commands,-Ribbons,-Status-Bars,-Oh-My!#status-bar-items) (WIP)
 - [Settings](https://github.com/kognise/volcano/wiki/Settings)
 - [Community Plugins](https://github.com/kognise/volcano/wiki/Community-Plugins) (WIP)
+
+## Examples
+
+- [The official word count plugin](https://github.com/kognise/volcano/blob/master/examples/word-count.js)
+- [A simple demo plugin](https://github.com/kognise/volcano/blob/master/examples/demo.js)
