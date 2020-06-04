@@ -13,7 +13,7 @@ class TestSettings extends SettingTab {
 		const exampleSetting = this.addTextSetting(
 			'Example setting',
 			'This has literally no purpose.',
-			'Example: 'foobar'
+			'Example: foobar'
 		)
 	}
 }
