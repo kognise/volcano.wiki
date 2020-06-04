@@ -57,3 +57,7 @@ class TestPlugin {
 ```
 
 You might want to check out the [full list of icons](https://github.com/kognise/volcano/wiki/Icons) for more options.
+
+## Status Bar Items
+
+WIP
