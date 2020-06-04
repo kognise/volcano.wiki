@@ -10,7 +10,7 @@ Here's an incomplete code example:
 
 ```js
 class TestPlugin {
-    /* -- SNIP -- */
+	/* -- SNIP -- */
 	
 	init(app, instance) {
 		this.app = app
@@ -41,7 +41,7 @@ Sidebar items are registered in a similar way to commands. There's a `registerRi
 
 ```js
 class TestPlugin {
-    /* -- SNIP -- */
+	/* -- SNIP -- */
 	
 	init(app, instance) {
 		this.app = app
