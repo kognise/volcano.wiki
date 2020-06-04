@@ -1,0 +1,50 @@
+Here's a full list of the built-in icons:
+
+- logo-crystal
+- create-new
+- trash
+- search
+- right-triangle
+- document
+- folder
+- pencil
+- left-arrow
+- right-arrow
+- three-horizontal-bars
+- dot-network
+- audio-file
+- image-file
+- pdf-file
+- gear
+- documents
+- blocks
+- go-to-file
+- presentation
+- cross-in-box
+- microphone
+- two-columns
+- link
+- popup-open
+- checkmark
+- hashtag
+- left-arrow-with-tail
+- right-arrow-with-tail
+- lines-of-text
+- vertical-three-dots
+- pin
+- magnifying-glass
+- info
+- horizontal-split
+- vertical-split
+- calendar-with-checkmark
+- sheets-in-box
+- up-and-down-arrows
+- broken-link
+- cross
+- any-key
+- reset
+- star
+- crossed-star
+- dice
+
+Last updated June 3rd, 2020.
