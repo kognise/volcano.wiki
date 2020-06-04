@@ -10,9 +10,9 @@ You've already seen `init` used in the earlier example, but Obsidian's plugin AP
 class TestPlugin {
 	constructor() {
 		this.id = 'test'
-    	this.name = 'Test plugin'
-    	this.description = 'Test plugin to demo Volcano.'
-    	this.defaultOn = false
+		this.name = 'Test plugin'
+		this.description = 'Test plugin to demo Volcano.'
+		this.defaultOn = false
 	}
 	
 	init(app, instance) {
